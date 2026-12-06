@@ -3,8 +3,6 @@
   <img alt="Three groups of bars: human effort in red, AI effort in black, and the two combined growing exponentially" src="https://github.com/user-attachments/assets/df9de618-f9dd-46d7-aabc-ee3ff558fdbe" width="100%">
 </picture>
  
-# Nate Lubeck
- 
 **AI adoption for firms that aren't tech companies.**
  
 I help firms that aren't "tech companies" adopt AI without the guesswork: a clear read on where they stand, a plan their team can actually run, and workflows that hold up in real work.
