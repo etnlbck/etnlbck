@@ -1,5 +1,5 @@
-<img width="1584" height="396" alt="linkedin-banner" src="https://github.com/user-attachments/assets/73247e10-b936-4427-b122-f2d281fc7bb9" />
 
+<img width="1584" height="396" alt="LinkedIn Banner Human x AI" src="https://github.com/user-attachments/assets/c892fdca-bf75-4617-9864-fb8a30fb0e19" />
 
 # Nate Lubeck — Architect of Certainty
 
